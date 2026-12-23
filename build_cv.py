@@ -58,7 +58,7 @@ tw, th = name_p.wrap(CONTENT_W * 0.62, 1000)
 name_p.drawOn(c, ML, y - th)
 
 contact_html = (
-    '<font color="#808080">San Francisco Bay Area</font><br/>'
+    '<font color="#808080">Columbus, GA</font><br/>'
     '<font color="#808080">+1 832-589-3878</font><br/>'
     '<link href="mailto:shanker.valipireddyai@gmail.com" color="#2a7ae2">shanker.valipireddyai@gmail.com</link><br/>'
     '<link href="https://shankervalipireddyai.github.io" color="#2a7ae2">shankervalipireddyai.github.io</link>'
@@ -67,7 +67,7 @@ contact_p = Paragraph(contact_html, st_contact)
 cw, chh = contact_p.wrap(CONTENT_W * 0.36, 1000)
 contact_p.drawOn(c, PAGE_W - MR - cw, y - chh)
 y -= max(th, chh) + 2
-draw_para(Paragraph("Principal Architect / AI Enablement Lead @ Aflac", st_sub), ML, CONTENT_W)
+draw_para(Paragraph("Architect / Associate Director, AI/ML &amp; Agentic AI @ Aflac", st_sub), ML, CONTENT_W)
 spacer(10)
 
 # ---------- helpers ----------
@@ -117,7 +117,7 @@ section("Professional Summary")
 draw_para(Paragraph(
     "Principal Architect and applied-AI leader with 20+ years of experience taking AI systems "
     "from discovery through pilot, stabilization, and production rollout in enterprise environments. "
-    "Currently <b>Principal Architect / AI Enablement Lead at Aflac</b>, driving enterprise GenAI and "
+    "Currently <b>Architect / Associate Director, AI/ML &amp; Agentic AI at Aflac</b>, driving enterprise GenAI and "
     "agentic AI adoption across 100+ engineering teams. Hands-on builder of multi-agent systems "
     "(LangGraph, CrewAI, MCP, LangChain), enterprise LLM evaluation and governance, and cloud-scale "
     "deployment on AWS, Azure, and GCP.", st_body), MAIN_X, RIGHT_X - MAIN_X - 8)
@@ -127,7 +127,7 @@ spacer(4)
 section("Work Experience")
 
 entry("Jan 2025 - Present",
-      "<b>Aflac</b>, <i>Principal Architect / AI Enablement Lead — AI/ML, Agentic AI, GenAI</i>",
+      "<b>Aflac</b>, <i>Architect / Associate Director — AI/ML, Agentic AI, GenAI</i>",
       "Georgia, USA",
       ("Spearheaded enterprise AI enablement: drove GenAI and agentic AI adoption across 100+ "
        "engineering teams via role-specific workshops and standardized \u2018AI Playbooks\u2019.",
@@ -192,6 +192,28 @@ spacer(2)
 # ---------- Publications & Conference Talks ----------
 section("Publications &amp; Conference Talks")
 pubs = [
+    ("AI Agents to Refactor Complex Pipelines and Modernize Enterprise Applications (Paper 1529) — Best Paper Award",
+     "ICAIN 2026, International Conference on Artificial Intelligence and Networking, Springer LNNS, November 2026"),
+    ("Shipping Agentic AI to Production: What a Regulated Enterprise Learned the Hard Way",
+     "Conf42 MLOps 2026, Online, November 19, 2026"),
+    ("Why Data Observability Matters",
+     "The AI Summit New York, Data Excellence Stage, Javits Center, December 9, 2026"),
+    ("Panelist, AI Ready Georgia Town Hall",
+     "Enterprise Technology Association / AI Ready America, Virtual, December 10, 2026"),
+    ("Panelist, CIO Exchange",
+     "November 10, 2026"),
+    ("Accepted paper presentation",
+     "IEEE SoutheastCon 2027, April 2027"),
+    ("The Quantum Deadline Inside Your Agent Stack: Post-Quantum Migration for AI Infrastructure",
+     "Agents Era AI Summit 2027, Singapore (virtual), April 1–2, 2027"),
+    ("Shipping Agentic AI to Production: What the Insurance Industry Learned the Hard Way (invited panel)",
+     "Agent Conference 2027, New York Hilton Midtown, May 17–18, 2027"),
+    ("Least-Privilege Agents: Per-Action, Risk-Calibrated Authorization for LLM Agents",
+     "AI Native Week San Diego 2027, May 24, 2027"),
+    ("Agentic AI in Production: Architecture, Governance, and Deployment in Regulated Enterprises",
+     "The Data Science Conference 2027, Gleacher Center, Chicago, May 28, 2027"),
+    ("Shipping Agentic AI to Production: What a Regulated Enterprise Learned the Hard Way (Session T11)",
+     "AI Con USA 2027, Hyatt Regency Seattle, June 10, 2027"),
     ("Enabling an Optimal Application Ecosystem on ZNS Storage",
      "Flash Memory Summit, Santa Clara, CA, August 2022"),
     ("An Artificial Intelligence Data Pipeline for Storing and Processing Ingested Data",
@@ -232,9 +254,25 @@ spacer(4)
 
 # ---------- Awards ----------
 section("Awards")
+draw_para(Paragraph("<b>50 Under 50 in AI \u2014 Inaugural 2026 Honoree</b>, HW Foundation; inaugural AI Impact Council member.", st_body), MAIN_X, RIGHT_X - MAIN_X - 8)
+spacer(3)
+draw_para(Paragraph("<b>Best Paper Award</b> \u2014 ICAIN 2026, Paper 1529.", st_body), MAIN_X, RIGHT_X - MAIN_X - 8)
+spacer(3)
 draw_para(Paragraph("<b>IBM Bravo Award.</b>", st_body), MAIN_X, RIGHT_X - MAIN_X - 8)
 spacer(3)
 draw_para(Paragraph("<b>Best Employee Award.</b>", st_body), MAIN_X, RIGHT_X - MAIN_X - 8)
+spacer(2)
+
+# ---------- Judging & Peer Review ----------
+section("Judging &amp; Peer Review")
+draw_para(Paragraph(
+    "34 peer reviews completed and 46 judging items scored in 2026; 3+ years of peer-reviewing experience. "
+    "<b>Awards judging:</b> Edison Awards 2027 (27 nominations), BIG Innovation Awards 2027 (11), "
+    "2027 Environment + Energy Leader Awards, Conrad Challenge Innovation Stage. "
+    "<b>Reviewer / program committee:</b> The Web Conference 2027 (WWW) Long Papers; IEEE SoutheastCon 2027 "
+    "Reviewing Committee (14 reviews); IEEE SysCon 2027 TPC; IEEE Cloud Summit 2027 TPC; ICHCSC 2027; "
+    "HotSoS 2027; IEEE Vehicular Technology Magazine; ASM Handbooks; Wiley-IEEE Press book manuscripts.",
+    st_body), MAIN_X, RIGHT_X - MAIN_X - 8)
 
 c.showPage()
 c.save()

@@ -137,12 +137,12 @@ r.font.name = "Helvetica"; r.font.size = Pt(27); r.font.color.rgb = DARK
 cp = contact_c.paragraphs[0]
 cp.alignment = WD_ALIGN_PARAGRAPH.RIGHT
 for text, is_link, url in [
-    ("San Francisco Bay Area", False, ""),
+    ("Columbus, GA", False, ""),
     ("+1 832-589-3878", False, ""),
     ("shanker.valipireddyai@gmail.com", True, "mailto:shanker.valipireddyai@gmail.com"),
     ("shankervalipireddyai.github.io", True, "https://shankervalipireddyai.github.io"),
 ]:
-    if text != "San Francisco Bay Area":
+    if text != "Columbus, GA":
         cp.add_run().add_break()
     if is_link:
         hyperlink(cp, url, text)
@@ -151,7 +151,7 @@ for text, is_link, url in [
         run.font.name = "Helvetica"; run.font.size = Pt(9.5)
         run.font.color.rgb = GRAY
 
-para("Principal Architect / AI Enablement Lead @ Aflac", size=13, italic=True,
+para("Architect / Associate Director, AI/ML & Agentic AI @ Aflac", size=13, italic=True,
      color=GRAY, space_before=4, space_after=6)
 
 # ---------- Education ----------
@@ -164,7 +164,7 @@ rich_para([
     ("Principal Architect and applied-AI leader with 20+ years of experience taking AI systems "
      "from discovery through pilot, stabilization, and production rollout in enterprise environments. "
      "Currently ", {}),
-    ("Principal Architect / AI Enablement Lead at Aflac", {"bold": True}),
+    ("Architect / Associate Director, AI/ML & Agentic AI at Aflac", {"bold": True}),
     (", driving enterprise GenAI and agentic AI adoption across 100+ engineering teams. Hands-on "
      "builder of multi-agent systems (LangGraph, CrewAI, MCP, LangChain), enterprise LLM evaluation "
      "and governance, and cloud-scale deployment on AWS, Azure, and GCP.", {}),
@@ -173,7 +173,7 @@ rich_para([
 # ---------- Work Experience ----------
 section("Work Experience")
 entry("Jan 2025 -\nPresent", "Aflac",
-      "Principal Architect / AI Enablement Lead \u2014 AI/ML, Agentic AI, GenAI",
+      "Architect / Associate Director \u2014 AI/ML, Agentic AI, GenAI",
       "Georgia, USA", [
     "Spearheaded enterprise AI enablement: drove GenAI and agentic AI adoption across 100+ engineering teams via role-specific workshops and standardized \u2018AI Playbooks\u2019.",
     "Led migration of a legacy $3M/year ETL platform to cloud-native AWS (Airflow, Glue), using AI agents to refactor complex pipelines and modernize enterprise applications.",
@@ -225,6 +225,28 @@ rich_para([
 # ---------- Publications ----------
 section("Publications & Conference Talks")
 for title, venue in [
+    ("AI Agents to Refactor Complex Pipelines and Modernize Enterprise Applications (Paper 1529) \u2014 Best Paper Award",
+     "ICAIN 2026, International Conference on Artificial Intelligence and Networking, Springer LNNS, November 2026"),
+    ("Shipping Agentic AI to Production: What a Regulated Enterprise Learned the Hard Way",
+     "Conf42 MLOps 2026, Online, November 19, 2026"),
+    ("Why Data Observability Matters",
+     "The AI Summit New York, Data Excellence Stage, Javits Center, December 9, 2026"),
+    ("Panelist, AI Ready Georgia Town Hall",
+     "Enterprise Technology Association / AI Ready America, Virtual, December 10, 2026"),
+    ("Panelist, CIO Exchange",
+     "November 10, 2026"),
+    ("Accepted paper presentation",
+     "IEEE SoutheastCon 2027, April 2027"),
+    ("The Quantum Deadline Inside Your Agent Stack: Post-Quantum Migration for AI Infrastructure",
+     "Agents Era AI Summit 2027, Singapore (virtual), April 1\u20132, 2027"),
+    ("Shipping Agentic AI to Production: What the Insurance Industry Learned the Hard Way (invited panel)",
+     "Agent Conference 2027, New York Hilton Midtown, May 17\u201318, 2027"),
+    ("Least-Privilege Agents: Per-Action, Risk-Calibrated Authorization for LLM Agents",
+     "AI Native Week San Diego 2027, May 24, 2027"),
+    ("Agentic AI in Production: Architecture, Governance, and Deployment in Regulated Enterprises",
+     "The Data Science Conference 2027, Gleacher Center, Chicago, May 28, 2027"),
+    ("Shipping Agentic AI to Production: What a Regulated Enterprise Learned the Hard Way (Session T11)",
+     "AI Con USA 2027, Hyatt Regency Seattle, June 10, 2027"),
     ("Enabling an Optimal Application Ecosystem on ZNS Storage",
      "Flash Memory Summit, Santa Clara, CA, August 2022"),
     ("An Artificial Intelligence Data Pipeline for Storing and Processing Ingested Data",
@@ -262,8 +284,23 @@ rich_para([(
 
 # ---------- Awards ----------
 section("Awards")
+rich_para([("50 Under 50 in AI \u2014 Inaugural 2026 Honoree", {"bold": True}),
+           (", HW Foundation; inaugural AI Impact Council member.", {})], space_after=2)
+rich_para([("Best Paper Award", {"bold": True}),
+           (" \u2014 ICAIN 2026, Paper 1529.", {})], space_after=2)
 rich_para([("IBM Bravo Award.", {"bold": True})], space_after=2)
 rich_para([("Best Employee Award.", {"bold": True})], space_after=2)
+
+# ---------- Judging & Peer Review ----------
+section("Judging & Peer Review")
+rich_para([(
+    "34 peer reviews completed and 46 judging items scored in 2026; 3+ years of peer-reviewing experience. "
+    "Awards judging: Edison Awards 2027 (27 nominations), BIG Innovation Awards 2027 (11), "
+    "2027 Environment + Energy Leader Awards, Conrad Challenge Innovation Stage. "
+    "Reviewer / program committee: The Web Conference 2027 (WWW) Long Papers; IEEE SoutheastCon 2027 "
+    "Reviewing Committee (14 reviews); IEEE SysCon 2027 TPC; IEEE Cloud Summit 2027 TPC; ICHCSC 2027; "
+    "HotSoS 2027; IEEE Vehicular Technology Magazine; ASM Handbooks; Wiley-IEEE Press book manuscripts.", {}),
+], space_after=2)
 
 doc.save("/home/hatch/workspace/github-site/Shanker_Valipireddy_CV.docx")
 print("docx written")
